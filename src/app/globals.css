@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Brand palette. The only hues in the product. */
+    --ink: 17 17 17;
+    --cream: 243 238 227;
+    --burnt-orange: 217 84 30;
+
+    /* Light mode: Cream surfaces, Ink text, Burnt Orange accents.
+       Derived shades are mixtures of the three brand colors. */
+    --background: 243 238 227;
+    --foreground: 17 17 17;
+    --card: 238 234 223;
+    --card-foreground: 17 17 17;
+    --popover: 238 234 223;
+    --popover-foreground: 17 17 17;
+    --primary: 217 84 30;
+    --primary-foreground: 17 17 17;
+    --secondary: 232 227 216;
+    --secondary-foreground: 17 17 17;
+    --muted: 232 227 216;
+    --muted-foreground: 96 94 90;
+    --accent: 217 84 30;
+    --accent-foreground: 17 17 17;
+    --destructive: 217 84 30;
+    --destructive-foreground: 17 17 17;
+    --border: 220 215 204;
+    --input: 130 127 122;
+    --ring: 217 84 30;
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    /* Dark mode: Ink surfaces, Cream text, Burnt Orange accents. */
+    --background: 17 17 17;
+    --foreground: 243 238 227;
+    --card: 28 28 28;
+    --card-foreground: 243 238 227;
+    --popover: 28 28 28;
+    --popover-foreground: 243 238 227;
+    --primary: 217 84 30;
+    --primary-foreground: 17 17 17;
+    --secondary: 40 39 38;
+    --secondary-foreground: 243 238 227;
+    --muted: 40 39 38;
+    --muted-foreground: 175 172 164;
+    --accent: 217 84 30;
+    --accent-foreground: 17 17 17;
+    --destructive: 217 84 30;
+    --destructive-foreground: 17 17 17;
+    --border: 51 50 48;
+    --input: 119 116 112;
+    --ring: 217 84 30;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings:
+      "rlig" 1,
+      "calt" 1;
+  }
+
+  ::selection {
+    background-color: rgb(var(--burnt-orange));
+    color: rgb(var(--ink));
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+}
