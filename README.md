@@ -266,4 +266,6 @@ The migration tests read the SQL text. They do not connect to a live database. L
 
 ## License
 
-Private project. No license is granted.
+This project is licensed under the [MIT License](LICENSE).
+
+Created and maintained by **Harinaath B**.
