@@ -66,17 +66,6 @@ flowchart LR
 | Tests        | Vitest                                                                  |
 | Deploy       | Vercel (Node.js runtime)                                                |
 
-## Design System
-
-The product uses only three brand colors. Components use semantic tokens such as `bg-background` and `text-primary`, never raw hex values.
-
-| Token        | Hex       | Role                                        |
-| :----------- | :-------- | :------------------------------------------ |
-| Ink Black    | `#111111` | Text in light mode, surfaces in dark mode   |
-| Cream        | `#F3EEE3` | Background in light mode, text in dark mode |
-| Burnt Orange | `#D9541E` | Buttons, accents, focus rings               |
-
-Light and dark mode work on every screen. Unit tests check contrast in both themes.
 
 ## Project Structure
 
