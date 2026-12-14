@@ -66,7 +66,6 @@ flowchart LR
 | Tests        | Vitest                                                                  |
 | Deploy       | Vercel (Node.js runtime)                                                |
 
-
 ## Project Structure
 
 ```
