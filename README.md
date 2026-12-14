@@ -2,7 +2,7 @@
 
 **Keep every subject. Find every file. Study in private.**
 
-[Run locally](#getting-started) · [Security](#security)
+[Live Demo](https://codexly-six.vercel.app) · [Run locally](#getting-started) · [Security](#security)
 
 ![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)
@@ -11,7 +11,7 @@
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Zod](https://img.shields.io/badge/Zod-4-3E67B1?style=flat-square)
 ![Vitest](https://img.shields.io/badge/Vitest-5-6E9F18?style=flat-square&logo=vitest&logoColor=white)
-![License](https://img.shields.io/badge/License-Private-111111?style=flat-square)
+![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 
 Codexly is a private study vault for one person. Organize material as **Subject → Module → Books, LLM Links, Files, and Photos**. Every account is isolated by Row Level Security. There are no public pages and no public file links. A user can also send a copy of one subject to another Codexly account.
 
